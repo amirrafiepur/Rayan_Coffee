@@ -1,0 +1,40 @@
+{% extends "menu/base.html" %}
+{% load static %}
+{% load humanize %}
+
+{% block content %}
+
+<section class="hero" id="hero">
+    <video class="hero-video" autoplay muted loop playsinline poster="{% static 'menu/images/hero-poster-placeholder.jpg' %}">
+        <source src="{% static 'menu/videos/hero-placeholder.mp4' %}" type="video/mp4">
+    </video>
+    <div class="hero-overlay"></div>
+    <div class="hero-content glass">
+        <h1>کافه رایان</h1>
+        <p>طعمی گرم، تجربه‌ای متفاوت</p>
+        <a href="#menu" class="btn-primary">مشاهده منو</a>
+    </div>
+</section>
+
+<section class="menu-wrapper" id="menu">
+    {% for category in categories %}
+    <div class="menu-category" id="{{ category.slug }}">
+        <h2 class="menu-category-title">{{ category.name }}</h2>
+
+        {% for item in category.items %}
+        <div class="menu-row">
+            <div class="menu-row-top">
+                <span class="menu-row-name">{{ item.name }}</span>
+                <span class="menu-row-price">{{ item.price|intcomma }} تومان</span>
+            </div>
+            {% if item.description %}
+            <p class="menu-row-desc">{{ item.description }}</p>
+            {% endif %}
+        </div>
+        {% endfor %}
+
+    </div>
+    {% endfor %}
+</section>
+
+{% endblock %}

@@ -1,0 +1,17 @@
+{% load static %}
+<header class="navbar" id="navbar">
+    <div class="navbar-inner glass">
+        <a href="{% url 'menu:home' %}" class="navbar-brand">
+            <img src="{% static 'menu/images/logo-for-dark-bg-150.png' %}" alt="کافه رایان">
+            <span>کافه رایان</span>
+        </a>
+        <nav class="navbar-links">
+            <a href="#hero">خانه</a>
+            <a href="#menu">منو</a>
+            <a href="#contact">تماس با ما</a>
+        </nav>
+        <button class="navbar-toggle" id="navToggle" aria-label="منو">
+            <span></span><span></span><span></span>
+        </button>
+    </div>
+</header>

@@ -1,0 +1,28 @@
+:root {
+    /* Base surface colors - near-black, matching the reference menu photo */
+    --color-bg: #100c0a;
+    --color-bg-alt: #17110d;
+    --color-card-bg: rgba(255, 255, 255, 0.035);
+
+    --color-cream: #f3e9da;
+    --color-coffee-dark: #1c140f;
+
+    /* Gold accent, retuned to match reference (warmer, more muted than pure gold) */
+    --color-gold: #c9a24d;
+    --color-gold-soft: rgba(201, 162, 77, 0.6);
+
+    /* Glass tokens (used for navbar / footer / hero-content) */
+    --glass-bg: rgba(255, 255, 255, 0.07);
+    --glass-border: rgba(255, 255, 255, 0.16);
+    --glass-blur: 14px;
+
+    /* Gold-bordered card tokens (used for menu category cards) */
+    --color-border-gold: rgba(201, 162, 77, 0.35);
+
+    --font-main: 'Vazirmatn', sans-serif;
+
+    --radius-md: 16px;
+    --radius-lg: 28px;
+
+    --transition: 0.35s ease;
+}
